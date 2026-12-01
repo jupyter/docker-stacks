@@ -23,7 +23,7 @@ RUN mamba install --yes \
 
 # Install TensorFlow, CUDA and cuDNN with pip
 RUN pip install -v --no-cache-dir \
-    'tensorflow[and-cuda]>=2.22.0rc1' && \
+    'tensorflow[and-cuda]>=2.22.0' && \
     fix-permissions "${CONDA_DIR}" && \
     fix-permissions "/home/${NB_USER}"
 
