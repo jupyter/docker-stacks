@@ -4,7 +4,7 @@ This page covers everything you need to run the full CI-equivalent checks locall
 
 ## Prerequisites
 
-- [Docker](https://docs.docker.com/get-started/get-docker/)
+- [Docker](https://docs.docker.com/get-docker/)
 - Python 3.12+
 - GNU Make
 - Git
