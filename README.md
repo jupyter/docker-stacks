@@ -101,7 +101,7 @@ more information is available in the [documentation](https://jupyter-docker-stac
 ## CPU Architectures
 
 - We publish containers for both `x86_64` and `aarch64` platforms
-- Single-platform images have either `aarch64-` or `x86_64-` tag prefixes, for example, `quay.io/jupyter/base-notebook:aarch64-python-3.13.14`
+- Single-platform images have either `aarch64-` or `x86_64-` tag prefixes, for example, `quay.io/jupyter/base-notebook:aarch64-python-3.14.10`
 - Starting from `2022-09-21`, we create multi-platform images (except `tensorflow-notebook`)
 - Starting from `2023-06-01`, we create a multi-platform `tensorflow-notebook` image as well
 - Starting from `2024-02-24`, we create CUDA enabled variants of `pytorch-notebook` image for `x86_64` platform
@@ -110,11 +110,17 @@ more information is available in the [documentation](https://jupyter-docker-stac
 
 ## Using old images
 
-[![Python versions badge](https://img.shields.io/badge/python-3.7%20%7C%203.8%20%7C%203.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/downloads/ "Python versions supported")
+[![Python versions badge](https://img.shields.io/badge/python-3.7%20%7C%203.8%20%7C%203.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue.svg)](https://www.python.org/downloads/ "Python versions supported")
 
 This project only builds one set of images at a time.
-The weekly build (`latest` tag) is based on `Ubuntu 26.04` and `Python 3.13`.
+The weekly build (`latest` tag) is based on `Ubuntu 26.04` and `Python 3.14`.
 If you want to use the older `Ubuntu` and/or `Python` version, you can use the following images:
+
+### Ubuntu 26.04
+
+| Build Date | Python | Tag            |
+| ---------- | ------ | -------------- |
+| 2026-11-30 | 3.13   | `930631cbbdac` |
 
 ### Ubuntu 24.04
 
