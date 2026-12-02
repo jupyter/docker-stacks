@@ -160,7 +160,7 @@ It contains:
   [cloudpickle](https://github.com/cloudpipe/cloudpickle),
   [conda-forge::blas=\*=openblas](https://www.openblas.net),
   [cython](https://cython.org),
-  [dask](https://www.dask.org/),
+  [dask](https://dask.org/),
   [dill](https://pypi.org/project/dill/),
   [h5py](https://www.h5py.org),
   [jupyterlab-git](https://github.com/jupyterlab/jupyterlab-git),
