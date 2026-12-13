@@ -24,14 +24,14 @@ repos:
 
   # Automatically sort python imports
   - repo: https://github.com/PyCQA/isort
-    rev: 5d9c96196def28a1819b6a755a669ec0a3add6aa # frozen: 10.0.0b2
+    rev: eb62da318ea543b82340f3d0a52bc0509c7e626e # frozen: 10.0.0b3
     hooks:
       - id: isort
         args: [--profile, black]
 
   # Autoformat: Python code
   - repo: https://github.com/psf/black-pre-commit-mirror
-    rev: a5439e9af2ff9371297bb1a76a01b8ad17989b88 # frozen: 26.10.1
+    rev: 0982bca89b7560234c1b1ff8f3144ef4165c232c # frozen: 26.12.0
     hooks:
       - id: black
         args: [--target-version=py312]
@@ -94,7 +94,7 @@ repos:
 
   # Autoformat: YAML, JSON, Markdown, etc.
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: 331f33fa4dfbcbca7c3da3620c137fde0faab273 # frozen: v3.9.10
+    rev: 82ec50716e4107c0131e9d07e4c115d8973d6892 # frozen: v3.10.2
     hooks:
       - id: prettier
 
@@ -111,7 +111,7 @@ repos:
 
   # Lint: Dockerfile
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # frozen: v2.15.1
+    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
     hooks:
       - id: hadolint-docker
         # The image tag in `entry` must be bumped together with `rev` (autoupdate does not touch it)
@@ -120,7 +120,7 @@ repos:
   # Lint: Dockerfile
   # We're linting .dockerfile files as well
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # frozen: v2.15.1
+    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
     hooks:
       - id: hadolint-docker
         name: Lint *.dockerfile Dockerfiles
@@ -138,7 +138,7 @@ repos:
 
   # Lint: Bash scripts
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: 479be5958357ba5ab65ce47172117348516860e9 # frozen: v3.14.1-1
+    rev: f610ff2b04f2e83e576ee003a985cff981e338fe # frozen: v3.15.0-1
     hooks:
       - id: shfmt
         args: [--write, --indent=4, --case-indent=true]
@@ -152,7 +152,7 @@ repos:
 
   # Lint: Python
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c # frozen: v0.17.3
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # frozen: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -165,21 +165,21 @@ repos:
 
   # Lint: Markdown
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: 341e2a331ba578029e66c2e01183e7a6b5ca9ab4 # frozen: v0.24.0
+    rev: d4df4cec471ce155946474590d7b95920f623ccb # frozen: v0.24.2
     hooks:
       - id: markdownlint-cli2
         args: [--fix]
 
   # Strip output from Jupyter notebooks
   - repo: https://github.com/kynan/nbstripout
-    rev: f5da19ce3b7b40e97c12ee9cd8ce97f48f97ddf7 # frozen: 0.9.1
+    rev: da2cc151867afb69f79efbc67ef466593635acf5 # frozen: 0.9.2
     hooks:
       - id: nbstripout
 
   # nbQA provides tools from the Python ecosystem like
   # pyupgrade, isort, black, and flake8, adjusted for notebooks.
   - repo: https://github.com/nbQA-dev/nbQA
-    rev: f96ec7f3b26a32619435686eb5813235f7e3327e # frozen: 1.9.1
+    rev: 17b4395d5238ca4d795017d1678b9e916c2c5bc2 # frozen: 1.10.0
     hooks:
       - id: nbqa-pyupgrade
         args: [--py312-plus]
@@ -190,7 +190,7 @@ repos:
 
   # Run black on python code blocks in documentation files.
   - repo: https://github.com/adamchainz/blacken-docs
-    rev: dda8db18cfc68df532abf33b185ecd12d5b7b326 # frozen: 1.20.0
+    rev: 747ea8f09d32450954f378aa0ab083216822c379 # frozen: 1.21.0
     hooks:
       - id: blacken-docs
         # --skip-errors is added to allow us to have python syntax highlighting even if
