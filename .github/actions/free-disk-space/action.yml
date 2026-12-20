@@ -5,7 +5,7 @@ runs:
   using: "composite"
   steps:
     - name: Install cargo-binstall 📦
-      uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
+      uses: cargo-bins/cargo-binstall@61bf47cba4e290bf1ba43faad383b29f44f7e5c6 # v1.30.0
 
     - name: Installing rmz
       shell: bash
